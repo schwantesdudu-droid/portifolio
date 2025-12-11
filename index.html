@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eduardo Schwantes - Programador Front-End</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Ícones do Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- ============================================
+         HEADER COM MENU FIXO
+         ============================================ -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Logo/Marca -->
+                <div class="nav-logo">
+                    <a href="#home">ES</a>
+                </div>
+
+                <!-- Menu Desktop -->
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link">Projetos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contato</a>
+                    </li>
+                </ul>
+
+                <!-- Botão Menu Mobile -->
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ============================================
+         SEÇÃO HERO
+         ============================================ -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Eduardo Schwantes</h1>
+                <p class="hero-subtitle">Programador Front-End</p>
+                <p class="hero-description">
+                    Criando interfaces modernas, responsivas e funcionais com HTML, CSS e JavaScript
+                </p>
+                <a href="#projects" class="btn btn-primary">Ver Meus Projetos</a>
+            </div>
+            <div class="hero-image">
+                <img src="euu.jpg" alt="Eduardo Schwantes" class="profile-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SEÇÃO SOBRE MIM
+         ============================================ -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Sobre Mim</h2>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="euu.jpg" alt="Eduardo Schwantes" class="about-img">
+                </div>
+
+                <div class="about-text">
+                    <h3>Quem sou eu?</h3>
+                    <p>
+                        Sou um jovem desenvolvedor front-end com foco em interfaces modernas, responsivas e funcionais. 
+                        Tenho experiência em projetos acadêmicos que envolvem criação de sites completos, design responsivo, 
+                        integração de elementos interativos e boas práticas de código.
+                    </p>
+                    <p>
+                        Busco constante evolução técnica e construção de experiências web eficientes, limpas e agradáveis 
+                        ao usuário. Meu objetivo é transformar ideias em soluções web de qualidade.
+                    </p>
+
+                    <!-- Skills -->
+                    <div class="skills">
+                        <h4>Habilidades Técnicas</h4>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <i class="fab fa-html5"></i>
+                                <span>HTML</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-css3-alt"></i>
+                                <span>CSS</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-js-square"></i>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SEÇÃO PROJETOS
+         ============================================ -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Meus Projetos</h2>
+            
+            <div class="projects-grid">
+                <!-- PROJETO 1: CoffeeTime -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="coff.jpg" alt="CoffeeTime - Cardápio Interativo">
+                        <div class="project-overlay">
+                            <a href="https://schwantesdudu-droid.github.io/CoffeTime/" target="_blank" class="btn btn-secondary">
+                                Ver Online
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>CoffeeTime</h3>
+                        <p>Cardápio interativo de café com filtros de produtos, carrinho de compras e tema claro/escuro.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJETO 2: PowerCheck -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="powe.jpg" alt="PowerCheck - Calculadora de Energia">
+                        <div class="project-overlay">
+                            <a href="https://schwantesdudu-droid.github.io/PowerCheck/" target="_blank" class="btn btn-secondary">
+                                Ver Online
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>PowerCheck</h3>
+                        <p>Calculadora de consumo de energia com cálculo de custos mensais e interface intuitiva.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJETO 3: Pousada Paradiso -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="pous.jpg" alt="Pousada Paradiso - Site de Hospedagem">
+                        <div class="project-overlay">
+                            <a href="https://schwantesdudu-droid.github.io/pousada-paradiso/" target="_blank" class="btn btn-secondary">
+                                Ver Online
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Pousada Paradiso</h3>
+                        <p>Site de pousada com informações de chalés, formulário de reserva e design responsivo.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SEÇÃO CONTATO
+         ============================================ -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contato</h2>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Vamos conversar?</h3>
+                    <p>
+                        Estou sempre aberto a novas oportunidades e projetos interessantes. 
+                        Sinta-se à vontade para entrar em contato comigo!
+                    </p>
+
+                    <!-- Informações de Contato -->
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:schwantesdudu@gmail.com">schwantesdudu@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/5549999425944" target="_blank">(49) 99942-5944</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Redes Sociais -->
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/eduardo_schwantes" target="_blank" class="social-link" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://github.com/schwantesdudu-droid" target="_blank" class="social-link" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Formulário de Contato -->
+                <!-- COMENTÁRIO: Para ativar o envio de e-mail, substitua o ACTION abaixo pelo seu endpoint Formspree.
+                     Exemplo: https://formspree.io/f/seu-id-aqui -->
+                <form class="contact-form" id="contactForm" action="https://formspree.io/f/xgvgpzln" method="POST">
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="name" placeholder="Seu nome completo" required>
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Assunto</label>
+                        <input type="text" id="subject" name="subject" placeholder="Assunto da mensagem" required>
+                        <span class="error-message" id="subjectError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" placeholder="Sua mensagem aqui..." rows="5" required></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                    <div class="form-message" id="formMessage"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         RODAPÉ
+         ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Eduardo Schwantes. Todos os direitos reservados.</p>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/eduardo_schwantes" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://github.com/schwantesdudu-droid" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
